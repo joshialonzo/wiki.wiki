@@ -25,5 +25,5 @@ ls -l
 ### Explore more information about a command
 
 ```bash
-ls -l
+man ls
 ```
