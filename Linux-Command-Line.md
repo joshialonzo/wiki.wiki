@@ -33,3 +33,9 @@ man ls
 ```bash
 ls --help
 ```
+
+### Search for a command that includes the selected word
+
+```bash
+apropos list
+```
