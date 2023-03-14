@@ -27,3 +27,9 @@ ls -l
 ```bash
 man ls
 ```
+
+### Long documentation of a command
+
+```bash
+ls --help
+```
