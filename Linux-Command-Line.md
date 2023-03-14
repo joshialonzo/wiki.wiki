@@ -75,3 +75,15 @@ CTRL + U
 ```bash
 CTRL + K
 ```
+
+### Copy selected text to clipboard
+
+```bash
+CTRL + Shift + C
+```
+
+### Paste text from clipboard
+
+```bash
+CTRL + Shift + V
+```
