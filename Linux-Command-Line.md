@@ -87,3 +87,27 @@ CTRL + Shift + C
 ```bash
 CTRL + Shift + V
 ```
+
+### Recall previous commands
+
+```bash
+Up Arrow
+```
+
+### Scroll previous commands
+
+```bash
+Down Arrow
+```
+
+### Search command history
+
+```bash
+CTRL + R
+```
+
+### Cancel command
+
+```bash
+CTRL + C
+```
