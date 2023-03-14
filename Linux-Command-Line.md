@@ -1,22 +1,28 @@
-## Install VirtualBox on Ubuntu 20.04
+### Install VirtualBox on Ubuntu 20.04
 
 ```bash
 sudo apt install virtualbox virtualbox-ext-pack
 ```
 
-## General structure of a command
+### General structure of a command
 
 ```bash
 command    option(s)    argument(s)
 ```
 
-## Lists the contents of the current folder
+### Lists the contents of the current folder
 
 ```bash
 ls
 ```
 
-## Lists the contents of the current folder in a long-listing format
+### Lists the contents of the current folder in a long-listing format
+
+```bash
+ls -l
+```
+
+### Explore more information about a command
 
 ```bash
 ls -l
