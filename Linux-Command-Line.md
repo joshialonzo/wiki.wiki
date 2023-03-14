@@ -63,3 +63,15 @@ CTRL + Left Arrow
 ```bash
 CTRL + Right Arrow
 ```
+
+### Delete from cursor to the line start
+
+```bash
+CTRL + U
+```
+
+### Delete from cursor to the line end
+
+```bash
+CTRL + K
+```
