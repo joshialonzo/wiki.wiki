@@ -76,13 +76,13 @@ CTRL + U
 CTRL + K
 ```
 
-### Copy selected text to clipboard
+### Copy selected text to the clipboard
 
 ```bash
 CTRL + Shift + C
 ```
 
-### Paste text from clipboard
+### Paste text from the clipboard
 
 ```bash
 CTRL + Shift + V
@@ -112,7 +112,9 @@ CTRL + R
 CTRL + C
 ```
 
-### Determine file type
+### Determines file type
+
+Tells us if it is a file, a directory, a link, or something else
 
 ```bash
 file
