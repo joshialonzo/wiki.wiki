@@ -111,3 +111,15 @@ CTRL + R
 ```bash
 CTRL + C
 ```
+
+### Determine file type
+
+```bash
+file
+```
+
+### Display file status
+
+```bash
+stat
+```
