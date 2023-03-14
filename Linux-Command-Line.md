@@ -39,3 +39,15 @@ ls --help
 ```bash
 apropos list
 ```
+
+### Move to the beginning of a line
+
+```bash
+CTRL + A
+```
+
+### Move to the end of a line
+
+```bash
+CTRL + E
+```
