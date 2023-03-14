@@ -15,3 +15,9 @@ command    option(s)    argument(s)
 ```bash
 ls
 ```
+
+## Lists the contents of the current folder in a long-listing format
+
+```bash
+ls -l
+```
