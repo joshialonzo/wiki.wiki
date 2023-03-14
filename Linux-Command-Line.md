@@ -51,3 +51,15 @@ CTRL + A
 ```bash
 CTRL + E
 ```
+
+### Move one word to the left
+
+```bash
+CTRL + Left Arrow
+```
+
+### Move one word to the right
+
+```bash
+CTRL + Right Arrow
+```
